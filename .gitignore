@@ -223,6 +223,7 @@ __marimo__/
 # Herald - Frontend
 frontend/node_modules/
 frontend/dist/
+!frontend/src/lib/
 
 # Environment variables
 .env
@@ -231,3 +232,4 @@ frontend/dist/
 
 # IDE
 .vscode/
+
